@@ -1,0 +1,302 @@
+[
+  {"id": "c01", "topic": "corporate", "level": 1, "title": "Morning meeting", "sentences": [
+    "Our team meets every morning at ten.",
+    "Each person shares what they finished yesterday.",
+    "Then we talk about the plan for today.",
+    "If someone is stuck, another member offers to help."
+  ]},
+  {"id": "c02", "topic": "corporate", "level": 1, "title": "Running late", "sentences": [
+    "I am going to be a few minutes late.",
+    "The traffic near the office is very heavy today.",
+    "Please start the meeting without me.",
+    "I will read the notes when I arrive."
+  ]},
+  {"id": "c03", "topic": "corporate", "level": 1, "title": "New colleague", "sentences": [
+    "A new designer joined our group on Monday.",
+    "She has worked on mobile applications for five years.",
+    "We showed her the office and gave her a laptop.",
+    "Please welcome her when you see her."
+  ]},
+  {"id": "c04", "topic": "corporate", "level": 2, "title": "Project update", "sentences": [
+    "The first version of the application is almost ready.",
+    "Our testers found three problems in the payment screen.",
+    "The developers are fixing them this afternoon.",
+    "We expect to release the update on Thursday morning."
+  ]},
+  {"id": "c05", "topic": "corporate", "level": 2, "title": "Asking for leave", "sentences": [
+    "I would like to take two days off next week.",
+    "My sister is getting married in our home town.",
+    "I have already completed the urgent tasks on my list.",
+    "My colleague will answer any questions while I am away."
+  ]},
+  {"id": "c06", "topic": "corporate", "level": 2, "title": "Client call", "sentences": [
+    "The client was happy with the design we presented.",
+    "However, they asked us to simplify the sign up process.",
+    "They also want a clear report at the end of every month.",
+    "We agreed to share a new draft by Friday."
+  ]},
+  {"id": "c07", "topic": "corporate", "level": 2, "title": "Better email", "sentences": [
+    "A good email has a short and clear subject line.",
+    "Start with the most important point in the first sentence.",
+    "Explain what you need and when you need it.",
+    "Read your message once before you send it."
+  ]},
+  {"id": "c08", "topic": "corporate", "level": 2, "title": "Office move", "sentences": [
+    "Our company is moving to a larger building next month.",
+    "The new office is close to the railway station.",
+    "Every team will have its own meeting room.",
+    "Please pack your personal items before the last weekend."
+  ]},
+  {"id": "c09", "topic": "corporate", "level": 3, "title": "Quarterly goals", "sentences": [
+    "This quarter we want to improve the experience of our customers.",
+    "Support requests should receive a response within one business day.",
+    "Each department will review its progress every two weeks.",
+    "Small improvements can produce significant results over time."
+  ]},
+  {"id": "c10", "topic": "corporate", "level": 3, "title": "Giving feedback", "sentences": [
+    "Useful feedback is specific, honest and respectful.",
+    "Describe what happened before you suggest what should change.",
+    "Listen carefully, because the other person may have information you missed.",
+    "Finally, agree on one practical step together."
+  ]},
+  {"id": "c11", "topic": "corporate", "level": 3, "title": "Budget review", "sentences": [
+    "The finance department reviewed our expenses yesterday.",
+    "Travel costs were higher than we had originally estimated.",
+    "Therefore, we will hold some meetings online instead.",
+    "The money we save can support additional training for employees."
+  ]},
+  {"id": "c12", "topic": "corporate", "level": 3, "title": "Interview", "sentences": [
+    "Thank you for giving me the opportunity to speak with you.",
+    "In my previous role, I managed a small group of engineers.",
+    "We delivered several difficult projects ahead of schedule.",
+    "I am looking for a position where I can continue to learn."
+  ]},
+  {"id": "c13", "topic": "corporate", "level": 2, "title": "Security reminder", "sentences": [
+    "Never share your password with anyone, even a close colleague.",
+    "Lock your computer whenever you leave your desk.",
+    "If a message looks strange, do not open the attached file.",
+    "Report it to the security team immediately."
+  ]},
+  {"id": "c14", "topic": "corporate", "level": 1, "title": "Lunch plan", "sentences": [
+    "The whole team is having lunch together on Friday.",
+    "We have booked a table at a small restaurant nearby.",
+    "Please tell me if you do not eat meat.",
+    "We will leave the office at one."
+  ]},
+  {"id": "d01", "topic": "daily", "level": 1, "title": "My morning", "sentences": [
+    "I wake up at six every day.",
+    "First, I drink a glass of warm water.",
+    "Then I walk in the park for half an hour.",
+    "After that, I take a bath and eat breakfast."
+  ]},
+  {"id": "d02", "topic": "daily", "level": 1, "title": "Grocery list", "sentences": [
+    "We need some milk, bread and fresh vegetables.",
+    "There is only one egg left in the fridge.",
+    "I will stop at the shop after work.",
+    "Can you send me the full list?"
+  ]},
+  {"id": "d03", "topic": "daily", "level": 1, "title": "Rainy day", "sentences": [
+    "It has been raining since early morning.",
+    "The children cannot play outside today.",
+    "They are drawing pictures near the window.",
+    "My mother is making hot soup for everyone."
+  ]},
+  {"id": "d04", "topic": "daily", "level": 1, "title": "Phone battery", "sentences": [
+    "My phone was almost dead this afternoon.",
+    "I had forgotten to charge it last night.",
+    "My friend let me borrow her charger.",
+    "Now I keep a spare one in my bag."
+  ]},
+  {"id": "d05", "topic": "daily", "level": 2, "title": "Cooking dinner", "sentences": [
+    "Tonight I am cooking rice with vegetables for my family.",
+    "First, wash the rice and leave it in water.",
+    "Next, cut the onions into thin pieces.",
+    "Fry them slowly until they turn golden brown."
+  ]},
+  {"id": "d06", "topic": "daily", "level": 2, "title": "Weekend plans", "sentences": [
+    "This weekend we are going to visit our grandparents.",
+    "They live in a quiet village about two hours away.",
+    "My grandmother always prepares something sweet for us.",
+    "We usually return home on Sunday evening."
+  ]},
+  {"id": "d07", "topic": "daily", "level": 2, "title": "Learning to save", "sentences": [
+    "I started writing down everything I spend each day.",
+    "At the end of the month, the total surprised me.",
+    "Most of my money was going on food delivery.",
+    "Now I cook at home more often."
+  ]},
+  {"id": "d08", "topic": "daily", "level": 2, "title": "Neighbours", "sentences": [
+    "The family next door moved here last winter.",
+    "Their little boy loves to play with our dog.",
+    "Whenever we travel, they water our plants.",
+    "It is wonderful to have people we can trust."
+  ]},
+  {"id": "d09", "topic": "daily", "level": 2, "title": "Power cut", "sentences": [
+    "The electricity went out just as we sat down to eat.",
+    "My father found two candles in the kitchen drawer.",
+    "We shared old stories while we waited.",
+    "Nobody looked at a screen for almost an hour."
+  ]},
+  {"id": "d10", "topic": "daily", "level": 3, "title": "Better sleep", "sentences": [
+    "Experts recommend going to bed at a regular time.",
+    "Bright screens can make it difficult to fall asleep.",
+    "Instead of scrolling, try reading a few pages of a book.",
+    "A comfortable, dark and quiet room also helps."
+  ]},
+  {"id": "d11", "topic": "daily", "level": 3, "title": "Household chores", "sentences": [
+    "We divided the household responsibilities so that nobody feels exhausted.",
+    "My brother washes the dishes and takes out the garbage.",
+    "I am responsible for the laundry and the bathroom.",
+    "On Saturdays, everyone cleans the living room together."
+  ]},
+  {"id": "d12", "topic": "daily", "level": 3, "title": "Doctor visit", "sentences": [
+    "I have had a headache and a slight fever since yesterday.",
+    "The doctor examined me and asked several questions.",
+    "She advised me to drink plenty of liquids and rest.",
+    "If the temperature does not drop, I should return on Friday."
+  ]},
+  {"id": "t01", "topic": "travel", "level": 1, "title": "At the station", "sentences": [
+    "The train to the city leaves at nine.",
+    "We are waiting on the second platform.",
+    "I bought our tickets online last night.",
+    "Please keep your bag close to you."
+  ]},
+  {"id": "t02", "topic": "travel", "level": 1, "title": "Ordering food", "sentences": [
+    "Could we have a table for two, please?",
+    "I would like the vegetable soup to start.",
+    "My friend wants a plate of noodles.",
+    "Please bring us some water as well."
+  ]},
+  {"id": "t03", "topic": "travel", "level": 2, "title": "Asking the way", "sentences": [
+    "Excuse me, could you tell me how to reach the museum?",
+    "Walk straight until you see a large clock tower.",
+    "Turn left there and cross the bridge.",
+    "The entrance is opposite the public library."
+  ]},
+  {"id": "t04", "topic": "travel", "level": 2, "title": "Hotel check in", "sentences": [
+    "Good evening, I have a reservation for three nights.",
+    "Here is a copy of my booking and my passport.",
+    "Is breakfast included in the price of the room?",
+    "I would prefer a room away from the street."
+  ]},
+  {"id": "t05", "topic": "travel", "level": 2, "title": "Missed flight", "sentences": [
+    "Our taxi was stuck in traffic for over an hour.",
+    "By the time we reached the airport, the gate had closed.",
+    "The woman at the counter found us seats on a later flight.",
+    "Next time we will leave much earlier."
+  ]},
+  {"id": "t06", "topic": "travel", "level": 2, "title": "At the bank", "sentences": [
+    "I want to open a savings account.",
+    "Which documents do I need to bring with me?",
+    "The clerk asked me to fill in a form.",
+    "My new card should arrive within a week."
+  ]},
+  {"id": "t07", "topic": "travel", "level": 3, "title": "Mountain trip", "sentences": [
+    "The narrow road climbed steadily through a thick forest.",
+    "As we went higher, the air became noticeably colder.",
+    "We stopped beside a waterfall to take photographs.",
+    "Although the journey was exhausting, the view was worth every minute."
+  ]},
+  {"id": "t08", "topic": "travel", "level": 3, "title": "Returning a product", "sentences": [
+    "I ordered a pair of headphones from your website last week.",
+    "Unfortunately, the left side stopped working after two days.",
+    "I have attached the receipt and a short video of the problem.",
+    "Please let me know whether you can replace them or refund my payment."
+  ]},
+  {"id": "s01", "topic": "story", "level": 1, "title": "The lost kitten", "sentences": [
+    "A small kitten sat alone under a bench.",
+    "It was cold and very hungry.",
+    "A girl gave it some milk and took it home.",
+    "Now it sleeps on her bed every night."
+  ]},
+  {"id": "s02", "topic": "story", "level": 1, "title": "The red kite", "sentences": [
+    "The boy made a red kite from old paper.",
+    "He ran across the field as fast as he could.",
+    "The wind lifted it high above the trees.",
+    "Everyone stopped to watch it fly."
+  ]},
+  {"id": "s03", "topic": "story", "level": 2, "title": "The honest shopkeeper", "sentences": [
+    "A customer left his wallet on the counter of a tiny shop.",
+    "The shopkeeper kept it safe for three days.",
+    "When the man returned, every note was still inside.",
+    "From that day, he bought everything from that shop."
+  ]},
+  {"id": "s04", "topic": "story", "level": 2, "title": "The mango tree", "sentences": [
+    "My grandfather planted a mango tree when he was young.",
+    "He knew it would take many years to give fruit.",
+    "Today our whole street enjoys its shade.",
+    "He says that patience is the sweetest thing he ever grew."
+  ]},
+  {"id": "s05", "topic": "story", "level": 2, "title": "The night bus", "sentences": [
+    "The last bus was nearly empty when I climbed aboard.",
+    "An old woman was holding a basket of yellow flowers.",
+    "She offered one to me without saying a word.",
+    "I still remember her gentle smile."
+  ]},
+  {"id": "s06", "topic": "story", "level": 3, "title": "The slow runner", "sentences": [
+    "Nobody expected the quiet student to finish the race.",
+    "She had practised alone on the empty ground every evening.",
+    "Halfway through, the faster runners began to lose their energy.",
+    "She continued at the same pace and crossed the line first."
+  ]},
+  {"id": "s07", "topic": "story", "level": 3, "title": "The locked box", "sentences": [
+    "While cleaning the attic, they discovered a wooden box with a rusty lock.",
+    "Inside were dozens of letters written by their great grandmother.",
+    "Each one described ordinary days with extraordinary affection.",
+    "The family spent the entire afternoon reading them aloud."
+  ]},
+  {"id": "s08", "topic": "story", "level": 3, "title": "The broken bridge", "sentences": [
+    "Heavy floods had destroyed the only bridge to the village.",
+    "Instead of waiting for assistance, the villagers gathered bamboo and rope.",
+    "The strongest carried materials while others prepared meals.",
+    "Within three days, children were crossing to school again."
+  ]},
+  {"id": "i01", "topic": "ideas", "level": 1, "title": "Water", "sentences": [
+    "Water is important for every living thing.",
+    "Our bodies need it to stay healthy.",
+    "Farmers use it to grow our food.",
+    "We should never waste it."
+  ]},
+  {"id": "i02", "topic": "ideas", "level": 1, "title": "Reading habit", "sentences": [
+    "Reading is a simple way to learn new words.",
+    "You do not need to finish a book quickly.",
+    "Just a few pages each day can help.",
+    "Choose a subject that you really enjoy."
+  ]},
+  {"id": "i03", "topic": "ideas", "level": 2, "title": "Being present", "sentences": [
+    "Many of us think about tomorrow while doing something else.",
+    "When you listen, try to give the speaker your full attention.",
+    "Notice each word instead of planning your reply.",
+    "A calm mind remembers much more."
+  ]},
+  {"id": "i04", "topic": "ideas", "level": 2, "title": "Trees", "sentences": [
+    "Trees give us fresh air and cool shade.",
+    "Their roots hold the soil together during heavy rain.",
+    "Birds and insects make their homes among the branches.",
+    "Planting one tree is a gift to the future."
+  ]},
+  {"id": "i05", "topic": "ideas", "level": 2, "title": "Making mistakes", "sentences": [
+    "Every mistake shows you something that you can improve.",
+    "People who never try anything new rarely make errors.",
+    "Instead of feeling ashamed, write the correct answer down.",
+    "You will probably remember it next time."
+  ]},
+  {"id": "i06", "topic": "ideas", "level": 3, "title": "The internet", "sentences": [
+    "The internet has changed the way people communicate and learn.",
+    "Information that once required hours of research now appears within seconds.",
+    "However, not everything we read online is accurate.",
+    "It is wise to compare several reliable sources."
+  ]},
+  {"id": "i07", "topic": "ideas", "level": 3, "title": "Healthy habits", "sentences": [
+    "Success rarely depends on a single enormous effort.",
+    "Consistent habits, practised daily, gradually shape our abilities.",
+    "Begin with something so easy that you cannot refuse.",
+    "Once it becomes natural, increase the difficulty a little."
+  ]},
+  {"id": "i08", "topic": "ideas", "level": 3, "title": "Listening well", "sentences": [
+    "Listening is different from simply hearing sounds.",
+    "A good listener pays attention to meaning, emotion and detail.",
+    "Asking thoughtful questions shows that you genuinely care.",
+    "This skill strengthens both friendships and professional relationships."
+  ]}
+]
